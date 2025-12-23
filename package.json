@@ -1,0 +1,14 @@
+{
+  "name": "cn-chatbot",
+  "version": "1.0.0",
+  "description": "Production-ready AI chatbot trained on custom data",
+  "scripts": {
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "ingest": "cd backend && node ingestData.js",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["chatbot", "ai", "rag", "nextjs", "express"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What is Coding Ninja?",
+    "answer": "Coding Ninja is an online coding platform that offers courses in programming, data structures, algorithms, web development, and competitive programming. It provides structured learning paths for students and professionals."
+  },
+  {
+    "question": "What courses does Coding Ninja offer?",
+    "answer": "Coding Ninja offers courses in C++, Java, Python, Data Structures & Algorithms, Web Development (MERN Stack), Machine Learning, Android Development, and Interview Preparation. All courses include video lectures, coding assignments, and doubt support."
+  },
+  {
+    "question": "How much does Coding Ninja cost?",
+    "answer": "Coding Ninja courses range from ₹15,000 to ₹75,000 depending on the program. They offer EMI options and occasional discounts. The premium plans include lifetime access, 1-on-1 mentorship, and placement assistance."
+  },
+  {
+    "question": "Does Coding Ninja provide placement assistance?",
+    "answer": "Yes, Coding Ninja provides comprehensive placement assistance including resume building, mock interviews, referral opportunities, and dedicated placement support. They have partnerships with 700+ companies including Google, Amazon, Microsoft, and Indian startups."
+  },
+  {
+    "question": "What is the refund policy?",
+    "answer": "Coding Ninja offers a 7-day money-back guarantee. If you're not satisfied with the course within the first 7 days, you can request a full refund. After 7 days, refunds are handled on a case-by-case basis."
+  },
+  {
+    "question": "How long does it take to complete a course?",
+    "answer": "Course duration varies: DSA courses take 3-4 months, Web Development takes 6 months, and Interview Preparation takes 2-3 months. All courses offer flexible schedules and lifetime access to course materials."
+  },
+  {
+    "question": "Do I get a certificate?",
+    "answer": "Yes, upon successful completion of a course, you receive a verified certificate from Coding Ninja. The certificate includes your name, course name, and completion date. You can share it on LinkedIn and include it in your resume."
+  },
+  {
+    "question": "Is there doubt support?",
+    "answer": "Yes, Coding Ninja provides 24/7 doubt support through their online platform. You can ask questions via chat, discussion forums, or schedule 1-on-1 sessions with teaching assistants. Response time is typically within 2-4 hours."
+  }
+]
